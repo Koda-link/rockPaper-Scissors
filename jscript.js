@@ -37,11 +37,11 @@ function playGame (playRound){
         }
     }
 
-    for(let countRound = 0 ; countRound < 5 ; countRound++){
+    // for(let countRound = 0 ; countRound < 5 ; countRound++){
         const yourHand = yourChoice();
         const robotHand = robotChoice();
         playRound (robotHand, yourHand);    
-    }
+    // }
     if(yourScore > robotScore){
         console.log("You (" + yourScore + ") won~ against >> " + robotScore);
     }

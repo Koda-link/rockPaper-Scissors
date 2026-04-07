@@ -1,0 +1,34 @@
+body{
+    background-color: powderblue;
+    padding: 35px;
+}
+.tableTop{
+    background-color: steelblue;
+    box-shadow:  -5px -8px cornflowerblue;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+h1{
+    color: ghostwhite;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+button{
+    font-size: 2.6rem;
+    margin: 15px 10px;
+    padding: 10px;
+    border-radius: 40px;
+    border-color: teal;
+    background-color: honeydew;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    border-color: honeydew;
+    background-color: teal;
+}
