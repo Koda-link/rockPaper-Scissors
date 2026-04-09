@@ -1,17 +1,21 @@
+let choices = document.querySelectorAll("button");
+choices.forEach((choice) => {choice.addEventListener("click", () => {
+    let yourChoice = choice.id;
+    playRound(robotChoice(), yourChoice);
+    })
+})
+
 
 function robotChoice(){
    let num = Math.floor(Math.random() * 3)
    return num === 2 ? "scissors" : num === 1 ? "paper" : "rock";
 }
-function yourChoice(){
-    let hand = window.prompt("Rock, paper or scissors?", "")
-    return hand.toLowerCase();
-}
+
 
 let robotScore = 0;
 let yourScore = 0;
 
-function playGame (playRound){
+
 
     function playRound (robotChoice, yourChoice){
 
@@ -37,20 +41,4 @@ function playGame (playRound){
         }
     }
 
-    // for(let countRound = 0 ; countRound < 5 ; countRound++){
-        const yourHand = yourChoice();
-        const robotHand = robotChoice();
-        playRound (robotHand, yourHand);    
-    // }
-    if(yourScore > robotScore){
-        console.log("You (" + yourScore + ") won~ against >> " + robotScore);
-    }
-    else if(yourScore < robotScore){
-        console.log("You (" + yourScore + ") lost, against: " + robotScore);
-    }else{
-        console.log(yourScore + "-" + robotScore + ": It's a tie!");
-    }
 
-}
-
-playGame();
