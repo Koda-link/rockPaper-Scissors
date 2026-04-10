@@ -2,21 +2,22 @@ body{
     background-color: powderblue;
     padding: 35px;
 }
-.tableTop{
-    background-color: steelblue;
-    box-shadow:  -5px -8px cornflowerblue;
+div{
     font-weight: bold;
     display: flex;
     align-items: center;
     flex-direction: column;
+    font-family: 'Trebuchet MS', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.6em;
     width: 50%;
     margin: auto;
     padding: 20px;
     border-radius: 5px;
 }
-h1{
+.tableTop{
+    background-color: steelblue;
+    box-shadow:  -5px -8px cornflowerblue;
     color: ghostwhite;
-    font-family: 'Trebuchet MS', sans-serif;
 }
 button{
     font-size: 2.6rem;
@@ -31,4 +32,11 @@ button{
 button:hover{
     border-color: honeydew;
     background-color: teal;
+}
+.verdict{
+    color: mintcream;
+    background-color: cornflowerblue;
+    box-shadow:  5px 8px steelblue;
+    text-align: center;
+    margin-top: 35px;
 }
